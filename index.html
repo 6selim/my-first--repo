@@ -8,7 +8,7 @@
   <style>
     :root{--ink:#172421;--muted:#52635d;--paper:#f2f6f4;--card:#ffffff;--green:#1f5f52;--mint:#d9eee5;--line:#d4e1da;--accent:#c87545}
     *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Avenir Next",Avenir,"Segoe UI",sans-serif;line-height:1.65}
-    a{color:var(--green)}.page{width:min(1060px,calc(100% - 40px));margin:0 auto}header{padding:25px 0}.nav{display:flex;align-items:center;justify-content:space-between;gap:18px}
+    a{color:var(--green)}.skip-link{position:absolute;top:-48px;left:16px;z-index:10;padding:8px 12px;border-radius:8px;color:white;background:var(--green)}.skip-link:focus{top:12px}.page{width:min(1060px,calc(100% - 40px));margin:0 auto}header{padding:25px 0}.nav{display:flex;align-items:center;justify-content:space-between;gap:18px}
     .brand{font-weight:800;letter-spacing:-.04em;text-decoration:none;color:var(--ink)}nav{display:flex;flex-wrap:wrap;gap:22px}nav a{color:var(--muted);text-decoration:none;font-size:.92rem}nav a:hover,nav a:focus-visible{color:var(--green);text-decoration:underline;text-underline-offset:4px}
     .hero{display:grid;grid-template-columns:1.5fr .8fr;gap:36px;align-items:center;min-height:390px;padding:clamp(30px,7vw,72px);border-radius:28px;background:var(--mint)}
     .eyebrow{color:var(--green);font-size:.78rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase}h1{max-width:650px;margin:12px 0 16px;font-size:clamp(2.6rem,7vw,5.5rem);line-height:.98;letter-spacing:-.065em}.hero p{max-width:530px;margin:0;color:#40544d;font-size:1.08rem}
@@ -22,8 +22,9 @@
   </style>
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
   <header><div class="page nav"><a class="brand" href="#home">SA.</a><nav aria-label="Main navigation"><a href="#about">About</a><a href="#skills">Skills</a><a href="#interests">Interests</a><a href="#contact">Contact</a></nav></div></header>
-  <main class="page">
+  <main class="page" id="main-content">
     <section class="hero" id="home" aria-labelledby="intro-title"><div><div class="eyebrow">Hello, welcome to my page</div><h1 id="intro-title">I’m Selim Ahmetoğlu.</h1><p>I’m studying a computing-related university program and exploring how technology can solve everyday problems.</p></div><div class="hero-mark" aria-hidden="true">SA</div></section>
     <section id="about" aria-labelledby="about-title"><div class="section-heading"><span>01</span><h2 id="about-title">A little about me</h2></div><div class="about"><p>I’m a university student building my knowledge in computing, one project and one new idea at a time. This page is a small introduction to what I’m learning and what I enjoy.</p><div class="note">I’m curious, motivated to keep learning, and interested in making useful things with technology.</div></div></section>
     <section id="skills" aria-labelledby="skills-title"><div class="section-heading"><span>02</span><h2 id="skills-title">Skills I’m building</h2></div><div class="grid"><article class="card"><div class="number">01 / LEARNING</div><h3>Computing fundamentals</h3><p>Developing a foundation through my university studies.</p></article><article class="card"><div class="number">02 / PRACTICE</div><h3>Problem solving</h3><p>Breaking ideas and challenges into manageable steps.</p></article><article class="card"><div class="number">03 / GROWING</div><h3>Web development</h3><p>Learning to create and improve simple web pages.</p></article></div></section>
