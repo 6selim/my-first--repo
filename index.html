@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A personal introduction and portfolio for Selim Ahmetoğlu.">
+  <title>Selim Ahmetoğlu | Personal Portfolio</title>
+  <style>
+    :root{--ink:#172421;--muted:#596964;--paper:#f6f6f1;--card:#fffefa;--green:#245c4b;--mint:#dcebe2;--line:#dce2da;--accent:#df8b5c}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Avenir Next",Avenir,"Segoe UI",sans-serif;line-height:1.65}
+    a{color:var(--green)}.page{width:min(1060px,calc(100% - 40px));margin:0 auto}header{padding:25px 0}.nav{display:flex;align-items:center;justify-content:space-between;gap:18px}
+    .brand{font-weight:800;letter-spacing:-.04em;text-decoration:none;color:var(--ink)}nav{display:flex;flex-wrap:wrap;gap:22px}nav a{color:var(--muted);text-decoration:none;font-size:.92rem}nav a:hover,nav a:focus-visible{color:var(--green);text-decoration:underline;text-underline-offset:4px}
+    .hero{display:grid;grid-template-columns:1.5fr .8fr;gap:36px;align-items:center;min-height:390px;padding:clamp(30px,7vw,72px);border-radius:28px;background:var(--mint)}
+    .eyebrow{color:var(--green);font-size:.78rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase}h1{max-width:650px;margin:12px 0 16px;font-size:clamp(2.6rem,7vw,5.5rem);line-height:.98;letter-spacing:-.065em}.hero p{max-width:530px;margin:0;color:#40544d;font-size:1.08rem}
+    .hero-mark{position:relative;justify-self:center;display:grid;place-items:center;width:clamp(150px,24vw,230px);aspect-ratio:1;border:1px solid rgba(36,92,75,.18);border-radius:50%;color:var(--green);background:rgba(255,254,250,.48);font-size:clamp(3rem,8vw,5rem);font-weight:800;letter-spacing:-.08em}.hero-mark:after{content:"";position:absolute;right:12px;bottom:12px;width:20px;height:20px;border-radius:50%;background:var(--accent)}
+    section{padding:76px 0 0;scroll-margin-top:24px}.section-heading{display:flex;align-items:baseline;gap:14px;margin-bottom:24px}.section-heading span{color:var(--accent);font-size:.84rem;font-weight:800}h2{margin:0;font-size:clamp(1.7rem,4vw,2.4rem);letter-spacing:-.045em}
+    .about{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:start}.about p{margin:0;color:var(--muted);font-size:1.04rem}.note{padding:24px;border-left:3px solid var(--accent);border-radius:0 14px 14px 0;background:var(--card);color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{min-height:150px;padding:23px;border:1px solid var(--line);border-radius:18px;background:var(--card)}.number{color:var(--accent);font-size:.78rem;font-weight:800}.card h3{margin:14px 0 5px;font-size:1.08rem}.card p{margin:0;color:var(--muted);font-size:.94rem}
+    .contact{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:clamp(24px,5vw,44px);border-radius:22px;color:#f8fbf7;background:var(--green)}.contact h2{color:white}.contact p{max-width:540px;margin:8px 0 0;color:#d9e7df}.contact-note{flex:0 0 auto;padding:11px 17px;border:1px solid rgba(255,255,255,.55);border-radius:999px;color:white;font-size:.92rem}
+    footer{padding:34px 0 28px;color:var(--muted);font-size:.86rem}footer .page{display:flex;justify-content:space-between;gap:15px}
+    @media(max-width:700px){.page{width:min(100% - 28px,540px)}.nav{align-items:flex-start;flex-direction:column}nav{gap:14px}.hero{grid-template-columns:1fr;gap:28px;min-height:0}.hero-mark{justify-self:start;width:120px;font-size:2.6rem}section{padding-top:56px}.about{grid-template-columns:1fr;gap:18px}.grid{grid-template-columns:1fr}.card{min-height:0}.contact{align-items:flex-start;flex-direction:column}footer .page{flex-direction:column}}
+  </style>
+</head>
+<body>
+  <header><div class="page nav"><a class="brand" href="#home">SA.</a><nav aria-label="Main navigation"><a href="#about">About</a><a href="#skills">Skills</a><a href="#interests">Interests</a><a href="#contact">Contact</a></nav></div></header>
+  <main class="page">
+    <section class="hero" id="home" aria-labelledby="intro-title"><div><div class="eyebrow">Hello, welcome to my page</div><h1 id="intro-title">I’m Selim Ahmetoğlu.</h1><p>I’m studying a computing-related university program and exploring how technology can solve everyday problems.</p></div><div class="hero-mark" aria-hidden="true">SA</div></section>
+    <section id="about" aria-labelledby="about-title"><div class="section-heading"><span>01</span><h2 id="about-title">A little about me</h2></div><div class="about"><p>I’m a university student building my knowledge in computing, one project and one new idea at a time. This page is a small introduction to what I’m learning and what I enjoy.</p><div class="note">I’m curious, motivated to keep learning, and interested in making useful things with technology.</div></div></section>
+    <section id="skills" aria-labelledby="skills-title"><div class="section-heading"><span>02</span><h2 id="skills-title">Skills I’m building</h2></div><div class="grid"><article class="card"><div class="number">01 / LEARNING</div><h3>Computing fundamentals</h3><p>Developing a foundation through my university studies.</p></article><article class="card"><div class="number">02 / PRACTICE</div><h3>Problem solving</h3><p>Breaking ideas and challenges into manageable steps.</p></article><article class="card"><div class="number">03 / GROWING</div><h3>Web development</h3><p>Learning to create and improve simple web pages.</p></article></div></section>
+    <section id="interests" aria-labelledby="interests-title"><div class="section-heading"><span>03</span><h2 id="interests-title">Things I’m interested in</h2></div><div class="grid"><article class="card"><div class="number">01</div><h3>Technology</h3><p>How digital tools work and how they can help people.</p></article><article class="card"><div class="number">02</div><h3>Learning</h3><p>Exploring new topics and turning lessons into practice.</p></article><article class="card"><div class="number">03</div><h3>Building projects</h3><p>Creating small projects to try out new ideas.</p></article></div></section>
+    <section id="contact" aria-labelledby="contact-title"><div class="contact"><div><div class="section-heading"><span>04</span><h2 id="contact-title">Let’s connect</h2></div><p>Feel free to email me. I’d be happy to hear from you.</p></div><span class="contact-note">Add your preferred contact details here.</span></div></section>
+  </main>
+  <footer><div class="page"><span>Made by Selim Ahmetoğlu</span><span>Personal portfolio · 2026</span></div></footer>
+</body>
+</html>
